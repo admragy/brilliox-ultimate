@@ -1,0 +1,162 @@
+<!DOCTYPE html>
+<html lang="ar" dir="rtl">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Brilliox Ultimate - Mobile App</title>
+    <link rel="manifest" href="/static/manifest.json">
+    <meta name="theme-color" content="#764ba2">
+    <style>
+        * { margin: 0; padding: 0; box-sizing: border-box; }
+        body {
+            font-family: 'Segoe UI', Tahoma, Geneva, Verdana, sans-serif;
+            background: linear-gradient(135deg, #667eea 0%, #764ba2 100%);
+            min-height: 100vh;
+            color: white;
+        }
+        .mobile-app {
+            max-width: 428px;
+            margin: 0 auto;
+            background: rgba(255,255,255,0.1);
+            min-height: 100vh;
+            backdrop-filter: blur(10px);
+        }
+        .header {
+            padding: 20px;
+            text-align: center;
+            background: rgba(0,0,0,0.2);
+        }
+        .header h1 {
+            font-size: 1.8em;
+            margin-bottom: 5px;
+        }
+        .version {
+            background: #4CAF50;
+            padding: 4px 12px;
+            border-radius: 15px;
+            font-size: 0.8em;
+            display: inline-block;
+        }
+        .features {
+            padding: 20px;
+        }
+        .feature-card {
+            background: rgba(255,255,255,0.15);
+            margin: 15px 0;
+            padding: 20px;
+            border-radius: 15px;
+            transition: transform 0.3s;
+        }
+        .feature-card:hover {
+            transform: translateY(-2px);
+        }
+        .feature-icon {
+            font-size: 2.5em;
+            margin-bottom: 10px;
+        }
+        .feature-title {
+            font-size: 1.2em;
+            margin-bottom: 8px;
+            font-weight: bold;
+        }
+        .feature-desc {
+            font-size: 0.9em;
+            opacity: 0.9;
+        }
+        .stats {
+            display: grid;
+            grid-template-columns: repeat(2, 1fr);
+            gap: 10px;
+            margin: 20px;
+        }
+        .stat-card {
+            background: rgba(255,255,255,0.1);
+            padding: 15px;
+            border-radius: 10px;
+            text-align: center;
+        }
+        .stat-number {
+            font-size: 1.5em;
+            font-weight: bold;
+            color: #FFD700;
+        }
+        .footer {
+            text-align: center;
+            padding: 20px;
+            opacity: 0.8;
+            font-size: 0.9em;
+        }
+    </style>
+</head>
+<body>
+    <div class="mobile-app">
+        <div class="header">
+            <h1>🚀 Brilliox Ultimate</h1>
+            <div class="version">v7.0.0</div>
+            <p style="margin-top: 10px;">Hunter Pro CRM</p>
+        </div>
+        
+        <div class="stats">
+            <div class="stat-card">
+                <div class="stat-number">4</div>
+                <div>نماذج AI</div>
+            </div>
+            <div class="stat-card">
+                <div class="stat-number">8</div>
+                <div>استراتيجيات</div>
+            </div>
+            <div class="stat-card">
+                <div class="stat-number">5</div>
+                <div>طرق المصادقة</div>
+            </div>
+            <div class="stat-card">
+                <div class="stat-number">100%</div>
+                <div>جاهز للإنتاج</div>
+            </div>
+        </div>
+        
+        <div class="features">
+            <div class="feature-card">
+                <div class="feature-icon">🤖</div>
+                <div class="feature-title">الذكاء الاصطناعي المتقدم</div>
+                <div class="feature-desc">4 نماذج مجانية: Ollama، Groq، Gemini Flash، OpenAI</div>
+            </div>
+            
+            <div class="feature-card">
+                <div class="feature-icon">📱</div>
+                <div class="feature-title">تكامل WhatsApp</div>
+                <div class="feature-desc">4 أنماط اتصال مع إرسال جماعي ودعم الوسائط</div>
+            </div>
+            
+            <div class="feature-card">
+                <div class="feature-icon">🎯</div>
+                <div class="feature-title">إعلانات Facebook الذكية</div>
+                <div class="feature-desc">8 استراتيجيات يونيكورن للإعلانات الاحترافية</div>
+            </div>
+            
+            <div class="feature-card">
+                <div class="feature-icon">🔐</div>
+                <div class="feature-title">المصادقة الذكية</div>
+                <div class="feature-desc">5 طرق مصادقة متقدمة مع إنشاء تلقائي للحسابات</div>
+            </div>
+            
+            <div class="feature-card">
+                <div class="feature-icon">🧠</div>
+                <div class="feature-title">التعلم الذاتي</div>
+                <div class="feature-desc">يتعلم من المحادثات وأداء الإعلانات والعملاء</div>
+            </div>
+            
+            <div class="feature-card">
+                <div class="feature-icon">💻</div>
+                <div class="feature-title">التوافق الشامل</div>
+                <div class="feature-desc">يعمل على جميع المنصات والأجهزة</div>
+            </div>
+        </div>
+        
+        <div class="footer">
+            <p>صُنع بـ ❤️ بواسطة فريق Brilliox</p>
+            <p>Production Ready ✅</p>
+        </div>
+    </div>
+</body>
+</html>
