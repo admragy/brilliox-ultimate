@@ -1,0 +1,29 @@
+# Vercel Configuration for Brilliox Ultimate v7.0.0
+{
+  "version": 2,
+  "name": "brilliox-ultimate",
+  "builds": [
+    {
+      "src": "main.py",
+      "use": "@vercel/python",
+      "config": {
+        "maxLambdaSize": "50mb"
+      }
+    }
+  ],
+  "routes": [
+    {
+      "src": "/(.*)",
+      "dest": "main.py"
+    }
+  ],
+  "env": {
+    "PYTHON_VERSION": "3.9",
+    "PYTHONPATH": "."
+  },
+  "functions": {
+    "main.py": {
+      "includeFiles": "**"
+    }
+  }
+}
